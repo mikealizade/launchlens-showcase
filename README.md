@@ -1,6 +1,7 @@
 # LaunchLens Showcase
 
-LaunchLens is a production-readiness auditor for AI-built and early-stage web apps.
+LaunchLens is an AI powered application for auditing AI-built and early-stage 
+web apps for production readiness.
 
 This showcase keeps the original React/TypeScript client, Node/Express backend,
 Prisma data layer, and worker structure, but only includes the slices that
